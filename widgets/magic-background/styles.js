@@ -70,9 +70,32 @@ export default function styles(theme, props) {
     textAlign: 'center',
   };
 
+  const devBanner = {
+    position: 'fixed',
+    top: '40px',
+    right: '-70px',
+    transform: 'rotate(45deg)',
+    backgroundColor: 'rgba(220, 38, 38, 0.85)',
+    color: 'white',
+    fontFamily: 'Lato, "Open Sans", Helvetica, Arial, sans-serif',
+    fontSize: '14px',
+    fontWeight: 'bold',
+    letterSpacing: '3px',
+    textAlign: 'center',
+    width: '250px',
+    padding: '8px 0',
+    boxShadow: '0 2px 6px rgba(0, 0, 0, 0.5)',
+    userSelect: 'none',
+    pointerEvents: 'none',
+    zIndex: 9999,
+    opacity: 1,
+    transition: 'opacity 0.2s ease-out',
+  };
+
   return {
     main,
     proto,
+    devBanner,
   };
 }
 
