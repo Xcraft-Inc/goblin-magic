@@ -77,7 +77,6 @@ export default function styles(theme, props) {
     transform: 'rotate(45deg)',
     backgroundColor: 'rgba(220, 38, 38, 0.85)',
     color: 'white',
-    fontFamily: 'Lato, "Open Sans", Helvetica, Arial, sans-serif',
     fontSize: '14px',
     fontWeight: 'bold',
     letterSpacing: '3px',
