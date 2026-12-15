@@ -27,8 +27,8 @@ export default class MagicBackground extends Widget {
     if (!banner) {
       return;
     }
-    const FADE_START = 60; // distance en px sous laquelle l'opacité est minimale
-    const FADE_END = 120; // distance en px au-dessus de laquelle l'opacité est pleine
+    const FADE_START = 60; /* px distance (min opacity) */
+    const FADE_END = 120; /* px distance (max opacity) */
     const MIN_OPACITY = 0.2;
 
     const rect = banner.getBoundingClientRect();
